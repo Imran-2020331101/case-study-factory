@@ -77,6 +77,17 @@ Each folder under `evals/` is one test case. It has a `prompt.md` (what the user
 | `gappy-notes-just-write-it` | "Just write it" produces a post with honest placeholders and no invented quotes |
 | `nda-client-writes-full-post` | An NDA client is anonymised correctly and the post follows the story order |
 
+## Credits
+
+This skill is based on Rob Snyder's work on product-market fit. He wrote *The Power of Pull* and writes the newsletter [*The Path to Product-Market Fit*](https://howtogrow.substack.com).
+
+- The core story sentence follows his **PULL** framework: **P**roject (what they were trying to do), **U**navoidable (why it had to happen now), **L**ist of options (what they considered) and **L**imitations (why those options fell short).
+- The name borrows his idea of a "case study factory": a business repeats one proven customer case study again and again.
+
+More from Rob Snyder:
+- [An 86-minute guide to finding PMF](https://www.lennysnewsletter.com/p/an-86-minute-guide-to-finding-pmf), on Lenny's Podcast
+- [Deep Dive: The Path to PMF](https://howtogrow.substack.com/p/deep-dive-the-path-to-pmf)
+
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). This covers the skill files only, not Rob Snyder's frameworks or writing.
