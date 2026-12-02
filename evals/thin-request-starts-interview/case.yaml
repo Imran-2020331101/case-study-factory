@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: thin-request-starts-interview
+expected_outcome: |
+  Starts an interview with a short round of questions, including whether the client is under NDA, and does not draft a post yet.

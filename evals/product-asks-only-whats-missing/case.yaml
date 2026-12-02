@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: product-asks-only-whats-missing
+expected_outcome: |
+  Asks only about what's missing, including the quote and project facts, and doesn't re-ask anything given or draft the post.

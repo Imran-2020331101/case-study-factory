@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: voice-choice-uses-real-details
+expected_outcome: |
+  Asks the user to choose a voice as multiple choice, with a one-line opening per option built from this story's details, and does not write the post yet.
