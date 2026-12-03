@@ -31,7 +31,7 @@ Every post follows one core story:
 Clone the repo into your skills folder:
 
 ```bash
-git clone https://github.com/<your-username>/case-study-factory.git ~/.claude/skills/case-study-factory
+git clone https://github.com/Imran-2020331101/case-study-factory.git ~/.claude/skills/case-study-factory
 ```
 
 To install it for one project only, clone it into that project's `.claude/skills/case-study-factory` folder instead.
